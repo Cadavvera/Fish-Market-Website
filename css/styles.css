@@ -1,0 +1,426 @@
+* {
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+    text-decoration: none;
+}
+
+
+body {
+    min-height: 100dvh;
+    font-size: 150%;
+    font-family: 'Bebas Neue';
+    color: #FCD5D1;
+}
+
+/* NAVIGATION */
+header {
+    padding: 20px 0px 20px 0px;
+}
+
+ul {
+    height: 80%;
+    list-style-type: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+.fishicon {
+    height: 60%;
+    margin-right: 10px;
+}
+
+.container {
+    width: 100%;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.brand, nav {
+    padding: 14px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding-top: 30px;
+    
+    background-color: #2e358f;
+    filter: drop-shadow(2px 2px 2px rgba(11, 3, 56, 0.5));
+    border-radius: 50px 0px 0px 50px;
+    
+    flex-basis: 60%;
+}
+
+.logo {
+    height: 80px;
+    padding-left: 60px;
+}
+
+/* FOOTER */
+
+.footer {
+display: grid;
+grid-template-columns: repeat(2, 1fr) 2fr;
+grid-template-rows: 1fr;
+grid-column-gap: 15px;
+grid-row-gap: 0px;
+
+background-image: url(../images/Pattern_Dark.jpg);
+height: 300px;
+
+padding: 2%;
+}
+
+.footerlogo {
+    height: 200px;
+    padding-left: 70px;
+    
+}
+
+.footernav {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-around;
+    flex-wrap: wrap;
+
+    height: 250px;
+}
+
+.footertxt {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-around;
+    flex-wrap: wrap;
+
+    font-size: 50px;
+}
+
+.fishicon:hover {
+    rotate: 90deg;
+}
+
+/* STYLE FOR THE ANIMATED BG - CODE SOURCE: https://www.w3schools.com/howto/howto_css_fullscreen_video.asp */
+
+/* Video Style */
+#myVideo {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  min-width: 100%;
+  min-height: 100%;
+
+  z-index: -1;
+}
+
+/* Ticket button */
+.ticketbutton {
+    background-color: #C12626;
+    filter: drop-shadow(2px 2px 2px rgba(11, 3, 56, 0.5));
+    border-radius: 30px;
+    
+    text-align: center;
+    justify-content: center;
+    padding: 20px;
+    width: 50%;
+    margin: auto;
+    margin-top: 2%;
+    margin-bottom: 2%;
+    
+    position: relative;
+
+    font-size: 200%;
+}
+
+.ticketbutton a {
+    color: #FCD5D1;
+}
+
+.ticketbutton:hover {
+    background-color: #9b1818;
+}
+
+.fishiconpink {
+    height: 65px;
+}
+
+/* Headlines */
+.headline {
+    padding: 2%;
+}
+
+/* --------------------HOME PAGE START-------------------- */
+
+/* Featured Artists */
+.bands {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+grid-template-rows: repeat(2, 1fr);
+grid-column-gap: 0px;
+grid-row-gap: 0px;
+}
+
+/* WEBSITE I USED FOR THE GRID: https://cssgrid-generator.netlify.app/ */
+
+.div1 { grid-area: 1 / 1 / 2 / 2; }
+.div2 { grid-area: 2 / 1 / 3 / 2; }
+.div3 { grid-area: 1 / 2 / 3 / 3; }
+.div4 { grid-area: 1 / 3 / 2 / 4; }
+.div5 { grid-area: 2 / 3 / 3 / 4; }
+
+.div1, .div2 {
+    text-align: end;
+}
+
+.div3 {
+    text-align: center;
+}
+
+.div4, .div5 {
+    text-align: start;
+}
+
+.artists {
+    text-align: center;
+
+    background: url(../images/Ice_BG.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    border: solid 10px #2e358f;
+
+    margin: 10% 0 10% 0;
+    padding: 2%;
+}
+
+main {
+    margin-bottom: 2%;
+}
+
+.art {
+    filter: drop-shadow(5px 5px 5px rgba(11, 3, 56, 0.5));
+    width: auto;
+    max-width: 100%;
+}
+
+.icon {
+    filter: drop-shadow(2px 2px 2px rgba(11, 3, 56, 0.5));
+}
+
+.icon:hover {
+    rotate: 5deg;
+}
+
+/* Newsletter */
+.newsletter {
+    margin: 10% 0 10% 0;
+}
+
+.newstext {
+    color: #FCD5D1;
+    font-size: 250%;
+}
+
+.signup {
+    width: 40%;
+}
+
+/* Scrolling Text */
+.marquee {
+	color: #FCD5D1;
+	letter-spacing: 2px;
+    font-size: 200%;
+    font-family: 'Bitcount Grid Double';
+    background-color: #000222;
+    padding: 2%;
+}
+
+
+/* --------------------HOME PAGE END-------------------- */
+
+/* --------------------PLAN PAGE START-------------------- */
+
+.schedule {
+    display: flex;
+    flex-direction: row;
+    justify-content:space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    margin: 5% 0 0 0;
+}
+
+.square, .description {
+    flex-basis: 45%;
+    padding: 40px;
+    font-family: "Nunito";
+    text-align: center;
+}
+
+.square {
+    background: url(../images/Ice_BG.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    border: solid 10px #2e358f;
+    border-radius: 20px;
+}
+
+.description {
+    background-color: #2e358f;
+    border-radius: 20px;
+}
+
+.purlogo {
+    height: 100px;
+}
+/* --------------------PLAN PAGE END-------------------- */
+
+/* --------------------ABOUT PAGE START-------------------- */
+
+/* About&Prices Section */
+.about {
+    display: flex;
+    flex-direction: row;
+    justify-content:space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    margin: 5% 0 5% 0;
+
+    background-color: #2e358f;
+}
+
+.festivalabout, .prices {
+    flex-basis: 45%;
+    padding: 40px;
+    font-family: "Nunito";
+}
+
+.festivalabout {
+    text-align: center;
+}
+
+.prices {
+    background-color: #FCD5D1;
+    border-radius: 30px;
+    color: #C12626;
+    text-align: center;
+}
+
+/* Merch Section */
+.merchandise {
+    display: flex;
+    flex-direction: row;
+    justify-content:space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    margin: 0% 0 5% 0;
+
+    background: url(../images/Ice_BG.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    border: solid 10px #2e358f;
+}
+
+.merchicons {
+    padding: 2%;
+    filter: drop-shadow(2px 2px 2px rgba(11, 3, 56, 0.5));
+    
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+/* FAQ Section */
+.faq {
+    background-color: #2e358f;
+    margin-bottom: 5%;
+}
+
+.faqtext {
+    flex-basis: 45%;
+}
+
+.faqtext, .note, .faq {
+    text-align: center;
+    font-family: "Nunito";
+}
+
+.note {
+    padding: 2%;
+}
+
+/* --------------------ABOUT PAGE END-------------------- */
+
+/* --------------------CONTACT PAGE START--------------------*/
+
+/* Container for contact page */
+.wrapper {
+    display: flex;
+    flex-direction: row;
+    justify-content:space-around;
+    align-items: flex-end;
+    flex-wrap: wrap;
+}
+
+input, textarea, select {
+    padding: 10px;
+    width: 100%;
+    margin: 0px;
+    
+    text-align: center;
+    font-size: 100%;
+    font-family: 'Nunito';
+
+    width: 100%;
+
+    filter: drop-shadow(2px 2px 2px rgba(11, 3, 56, 0.5));
+}
+
+button {
+    background-color: #F9B8AE;
+    border-radius: 10px;
+    border: none;
+    filter: drop-shadow(2px 2px 2px rgba(11, 3, 56, 0.5));
+
+    font-family: "Bebas Neue";
+    color: #9b1818;
+    font-size: 200%;
+
+    padding: 0 2% 0 2%;
+    margin: 20px;
+}
+
+button:hover {
+    background-color: #f77c7c;
+}
+
+form, iframe {
+    flex-basis: 45%;
+    text-align: center;
+}
+
+label {
+    color: #2e358f;
+}
+/* --------------------CONTACT PAGE END--------------------*/
+
+@media screen and (max-width:720px){
+    .container {
+        justify-content: center;
+    }
+
+    nav {
+        border-radius: 50px;
+        padding: 0% 2% 5% 2%;
+    }
+
+    .logo {
+        height: 80px;
+    }
+}
